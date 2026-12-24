@@ -94,18 +94,22 @@ print('\nსავარჯიშო 3: მოლარე.',"-"*80,sep='\n')
 
 price = 50
 
-while accepted := int(input(f"გადასახადი თანხის ოდენობა არის {price} ლარი. გთხოვთ შეიტანოთ კუპიურა (5, 10 ან 20 ლარი): ").strip()):
-    if accepted not in [5, 10, 20]:
-        print("გთხოვთ შეიტანოთ ვალიდური კუპიურა (5, 10 ან 20 ლარი).")
-        continue
+while True:
+    try:
+        accepted = int(input(f"გადასახადი თანხის ოდენობა არის {price} ლარი. გთხოვთ შეიტანოთ კუპიურა (5, 10 ან 20 ლარი): ").strip())
+        if accepted not in [5, 10, 20]:
+            raise Exception()
 
-    price -= accepted
+        price -= accepted
 
-    if price > 0:
-        print(f"გადასახდელი თანხა დარჩა: {price} ლარი.")
-    else:
-        change = abs(price)
-        print(f"გადასახდელი თანხა განულდა. თქვენ მიიღებთ ხურდას: {change} ლარი.")
-        break
+        if price > 0:
+            print(f"გადასახდელი თანხა დარჩა: {price} ლარი.")
+        else:
+            change = abs(price)
+            print(f"გადასახდელი თანხა განულდა. თქვენ მიიღებთ ხურდას: {change} ლარი.")
+            break
+        
+    except Exception:
+        print("შეიყვანეთ მხოლოდ რიცხვი (5, 10 ან 20 ლარი).")
 
 print("\nhomework #5 დასრულებულია. ნახვამდის!")
