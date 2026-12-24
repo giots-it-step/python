@@ -13,7 +13,7 @@ while True:
 
         factorial = 1
         sequence_actions = ""
-        for i in range(1, number + 1):
+        for i in range(number , 0, -1):
             
             factorial *= i
             sequence_actions += f"{i} x "
