@@ -5,18 +5,28 @@ print('სავარჯიშო 1: რიცხვის ფაქტორ�
 # 1. დაწერეთ პროგრამა, რომელიც მომხმარებელს შეეკითხება რიცხვს და გამოითვლის ამ რიცხვის ფაქტორიალს, შეგახსენებთ რომ ფაქტორიალი 
 # არის ამ რიცხვის ნამრავლი ყველა მთელ რიცხვზე 1-მდე, ანუ 5-ის ფაქტორიალი არის 5 X 4 X 3 X 2 X 1 (დაწერეთ for ლუპის გამოყენებით)
 
-number = int(input("შეიყვანეთ რიცხვი ფაქტორიალის გამოსათვლელად: ").strip())
+while True:
+    try:
+        number = int(input("შეიყვანეთ რიცხვი ფაქტორიალის გამოსათვლელად: ").strip())
+        if number <= 0:
+            raise Exception()
+            continue
+        factorial = 1
+        sequence_actions = ""
+        for i in range(1, number + 1):
+            
+            factorial *= i
+            sequence_actions += f"{i} x "
 
-factorial = 1
-sequence_actions = ""
-for i in range(1, number + 1):
-    
-    factorial *= i
-    sequence_actions += f"{i} x "
+        sequence_actions = sequence_actions.rstrip(" x ")
 
-sequence_actions = sequence_actions.rstrip(" x ")
+        print(f"{number}-ის ფაქტორიალი არის: {sequence_actions} = {factorial}")
 
-print(f"{number}-ის ფაქტორიალი არის: {sequence_actions} = {factorial}")
+        break
+
+    except Exception:
+        print("!!! შეიყვანეთ მთელი დადებითი რიცხვი ფაქტორიალის გამოსათვლელად: ")
+
 
 input("\nგთხოვთ დააჭიროთ Enter-ს გაგრძელებისთვის...")
 
