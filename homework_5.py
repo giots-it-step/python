@@ -10,7 +10,7 @@ while True:
         number = int(input("შეიყვანეთ რიცხვი ფაქტორიალის გამოსათვლელად: ").strip())
         if number <= 0:
             raise Exception()
-            continue
+
         factorial = 1
         sequence_actions = ""
         for i in range(1, number + 1):
