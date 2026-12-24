@@ -92,3 +92,5 @@ while accepted := int(input(f"გადასახადი თანხის 
         change = abs(price)
         print(f"გადასახდელი თანხა განულდა. თქვენ მიიღებთ ხურდას: {change} ლარი.")
         break
+
+print("\nhomework #5 დასრულებულია. ნახვამდის!")
