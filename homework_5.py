@@ -8,10 +8,15 @@ print('სავარჯიშო 1: რიცხვის ფაქტორ�
 number = int(input("შეიყვანეთ რიცხვი ფაქტორიალის გამოსათვლელად: ").strip())
 
 factorial = 1
+sequence_actions = ""
 for i in range(1, number + 1):
+    
     factorial *= i
+    sequence_actions += f"{i} x "
 
-print(f"{number}-ის ფაქტორიალი არის: {factorial}")
+sequence_actions = sequence_actions.rstrip(" x ")
+
+print(f"{number}-ის ფაქტორიალი არის: {sequence_actions} = {factorial}")
 
 input("\nგთხოვთ დააჭიროთ Enter-ს გაგრძელებისთვის...")
 
