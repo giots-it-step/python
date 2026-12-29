@@ -1,15 +1,10 @@
 import random 
 
 my_tasks = []
-my_tasks.append("სავარჯიში #1. რიცხვების ჯამი და საშუალო")
-my_tasks.append("სავარჯიში #2. ლისტის უნიკალური ელემენტები")
-my_tasks.append("სავარჯიში #3. სიების გენერაცია")   
-my_tasks.append("სავარჯიში #4. თანამშრომლების ასაკის ძიება")
-
-print(f"\nhomework #6:","-"*80,sep='\n')
-for index, task in enumerate(my_tasks, start=1):
-    print(f"{index}. {task}")
-print("-"*80,sep='\n')
+my_tasks.append("რიცხვების ჯამი და საშუალო")
+my_tasks.append("ლისტის უნიკალური ელემენტები")
+my_tasks.append("სიების გენერაცია")   
+my_tasks.append("თანამშრომლების ასაკის ძიება")
 
 while True:
   
@@ -23,7 +18,7 @@ while True:
         
         print(f"\nსავარჯიშოები:","-"*80,sep='\n')
         for index, task in enumerate(my_tasks, start=1):
-            print(f"{index}. {task}")
+            print(f"{index} - სავარჯიშო #{index}. {task}")
         print("-"*80,sep='\n')
 
     elif choice == '1':
@@ -171,4 +166,4 @@ while True:
 
 
     else:
-        print(f"\nERROR: გთხოვთ შეიყვანოთ სწორი ნომერი 1-დან {len(my_tasks)}-ის ჩათვლით, ან შეიყვანოთ '0' პროგრამის დასასრულებლად.")
+        print(f"\nERROR: ასეთი სავარჯიშო არ არსებობს.")
